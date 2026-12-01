@@ -109,14 +109,7 @@ function finish(){
  show('result');
 }
 $('start').addEventListener('click',()=>{position=0;answers={};show('quiz');render();});$('back').addEventListener('click',()=>{if(position>0){position--;render();}});$('reset').addEventListener('click',()=>{position=0;answers={};show('intro');});
-$('feedbackForm').addEventListener('submit',async e=>{e.preventDefault();const form=e.currentTarget;const status=$('feedbackStatus');status.textContent='送信中…';const body=new URLSearchParams(new FormData(form));try{const res=await fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:body.toString()});if(!res.ok)throw new Error(`送信エラー（${res.status}）`);status.textContent='送信を受け付けました。運営者による保存確認は別途必要です。';form.reset();}catch(err){status.textContent=`送信できませんでした：${err.message}`;}});
-
-// GitHub Pages does not provide Netlify Functions or Forms. Never imply they work.
-if(location.hostname.endsWith('github.io')){
-  $('feedbackForm').querySelectorAll('input,textarea,select,button').forEach(el=>el.disabled=true);
-  $('feedbackStatus').textContent='この公開先では感想の保存・送信はできません。';
-}
-
+// Feedback is collected via Google Forms on the public page.
 $('openProDemo').addEventListener('click',()=>{show('proDemo');window.scrollTo(0,0)});
 $('closeProDemo').addEventListener('click',()=>{show('intro');window.scrollTo(0,0)});
 setupProUI();
