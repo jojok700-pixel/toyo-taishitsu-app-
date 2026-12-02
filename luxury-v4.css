@@ -1,0 +1,53 @@
+/* Premium V4: visually grounded, accessible, responsive. Original diagnosis functions unchanged. */
+:root{--v4-gold:#dbb36d;--v4-cream:#fff6e5;--v4-deep:#063c3b}
+html{scroll-behavior:smooth}body{background:#072e32!important}
+body>header{background:#062d30!important;padding:12px 14px!important;border-bottom:1px solid #cda36a!important}
+body>header .brand{color:#fae8c3!important;font-family:'Yu Mincho','Hiragino Mincho ProN',serif!important;letter-spacing:.035em;font-size:clamp(18px,4.1vw,24px)!important}
+body>header small{color:#e4d7bb!important}
+main{max-width:700px!important;margin:auto!important;padding:0!important}
+#intro.luxury-home{background:#fff7e6!important;border:0!important;border-radius:0!important;padding:0!important;margin:0!important;box-shadow:none!important;overflow:hidden!important}
+.luxury-cover{position:relative;isolation:isolate;min-height:390px!important;padding:18px 22px 112px!important;text-align:center!important;background:linear-gradient(180deg,#052b35aa 0%,#063e4230 45%,#0a3835b0 100%),url('./luxury-landscape-v4.svg') center 43%/cover no-repeat!important;overflow:hidden}
+.luxury-cover:before{content:'';position:absolute;inset:10px;border:1.5px solid #e5bd78c9;border-radius:15px;pointer-events:none;z-index:1}
+.luxury-cover:after{content:'';position:absolute;inset:15px;border:1px solid #e1be7850;border-radius:11px;pointer-events:none}
+.cover-top{position:relative;z-index:2;display:flex;align-items:center;justify-content:center;gap:8px;margin:12px auto 14px;color:#ffeac4;font:800 clamp(16px,4.6vw,25px) 'Yu Mincho','Hiragino Mincho ProN',serif;letter-spacing:.04em;text-shadow:0 3px 9px #031f28}
+.cover-top small{font-size:.7em}.cover-leaf{color:#e1b963;font-size:14px}
+.cover-rule{position:relative;z-index:2;display:flex;align-items:center;justify-content:center;gap:12px;color:#ffe4a8;font:700 12px sans-serif;letter-spacing:.3em}
+.cover-rule i{height:1px;width:32px;background:#ecd49a}.cover-rule i:last-child{transform:scaleX(-1)}
+.cover-seal{position:relative;z-index:2;margin:20px auto 0;display:flex;align-items:center;justify-content:center;gap:7px;width:fit-content;color:#f7e4ae;font-family:'Yu Mincho',serif;font-size:12px;text-shadow:0 2px 5px #00282f;letter-spacing:.1em}
+.cover-seal span{color:#edbf79}
+.cover-pretitle{position:relative;z-index:2;margin:24px 0 6px!important;color:#fff2ce!important;font-size:12px!important;letter-spacing:.16em;text-shadow:0 3px 8px #092d32}
+.luxury-cover h1{position:relative;z-index:2;margin:4px auto 0!important;font:800 clamp(30px,8vw,52px)/1.45 'Yu Mincho','Hiragino Mincho ProN',serif!important;letter-spacing:.04em!important;color:#fff3d6!important;text-shadow:0 3px 2px #0e3835,0 8px 17px #001b2c,0 0 22px #dfb86a5c}
+.luxury-cover h1 em{font-style:normal;color:#ffdf9d}.cover-divider{position:relative;z-index:2;color:#f0ce8c;margin:22px auto 0;font-size:16px}
+.luxury-paper{position:relative;z-index:3;margin:-73px 13px 0!important;padding:19px 13px 26px!important;border:2px solid #cc9b54!important;border-radius:27px 27px 15px 15px!important;background:radial-gradient(circle at 50% 3%,#fffef8,#fff3db 60%,#f1dfba)!important;box-shadow:0 -4px 35px #f6d89f24,0 8px 30px #192b204a,inset 0 0 0 5px #fffaf0!important}
+.luxury-paper:before{content:'';position:absolute;inset:8px;border:1px solid #d7b477;border-radius:20px;pointer-events:none}
+.choice-kicker{position:relative;color:#a07846!important;font:700 9px sans-serif!important;letter-spacing:.3em;text-align:center;margin:4px 0 3px!important}
+.chapter-header{display:flex;align-items:center;justify-content:center;gap:12px;margin:5px 0 18px;color:#aa7d3d}
+.chapter-header h2{font:800 clamp(20px,5.4vw,27px) 'Yu Mincho','Hiragino Mincho ProN',serif!important;line-height:1.5!important;color:#3c2e22!important;white-space:nowrap;margin:0!important;border:0!important;padding:0!important}
+.chapter-header>span{color:#bc914d}
+#intro .mode-switch{border:0!important;background:transparent!important;padding:0!important;margin:0!important;box-shadow:none!important}
+#intro .mode-buttons{display:grid!important;grid-template-columns:1fr 1fr!important;gap:11px!important}
+#intro .mode-buttons button{display:flex!important;flex-direction:column;align-items:center;justify-content:center;border-radius:16px!important;min-height:112px!important;padding:14px 6px!important;background:linear-gradient(140deg,#fffdf5,#fff0cf)!important;border:2px solid #cba35e!important;box-shadow:0 5px 0 #bfa17670,0 9px 16px #4b301e25!important;color:#463627!important;transition:transform .15s;line-height:1.35!important;width:100%!important;min-width:0!important}
+#intro .mode-buttons button.selected{background:linear-gradient(140deg,#14624c,#064133)!important;color:#fff1cd!important;border:2px solid #eac780!important;box-shadow:inset 0 0 0 2px #61967680,0 6px 0 #9472486e,0 9px 18px #244c3e3a!important}
+#intro .mode-buttons button:active{transform:scale(.97)}.mode-symbol{font-size:27px!important;margin-bottom:6px}.mode-buttons button strong{font:800 clamp(16px,4.1vw,22px) 'Yu Mincho',serif!important}.mode-buttons button small{font-size:10px!important;line-height:1.4!important;white-space:normal}
+#intro .mode-explain{text-align:center!important;color:#6a5945!important;margin:13px 0 7px!important;font-size:11px!important}
+#intro #start{display:block!important;width:100%!important;min-height:58px!important;padding:13px 7px!important;margin:13px 0 25px!important;background:linear-gradient(160deg,#13705a,#073b36)!important;color:#fff2cf!important;border:2px solid #e7c780!important;border-radius:15px!important;box-shadow:0 4px 0 #967a4e7c,0 8px 15px #0b433c42!important;font:800 clamp(14px,4.2vw,20px) 'Yu Mincho',serif!important}
+.character-frame{border-top:1px solid #d6bc8e;padding:18px 0 0!important;margin-top:5px}
+.character-lead{text-align:center!important;color:#6a5945!important;font-size:11px!important;margin:-10px 0 16px!important}
+#intro .mascot-gallery{background:transparent!important;border:0!important;margin:0!important;padding:0!important;box-shadow:none!important}
+#intro #gallery{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:8px!important}
+#intro #gallery>.mascot-card{min-width:0!important;padding:4px 2px 9px!important;border:1.5px solid #cba66b!important;border-radius:14px!important;background:linear-gradient(170deg,#fff9ea,#f7e2c1)!important;box-shadow:inset 0 0 0 2px #fff9e8,0 5px 8px #65451e25!important;overflow:hidden}
+#intro #gallery>.mascot-card:nth-child(2),#intro #gallery>.mascot-card:nth-child(5){background:linear-gradient(170deg,#fbffe9,#e5eccb)!important}
+#intro #gallery>.mascot-card:nth-child(3),#intro #gallery>.mascot-card:nth-child(4){background:linear-gradient(170deg,#fff6ef,#f9d9c8)!important}
+#intro #gallery>.mascot-card:nth-child(6),#intro #gallery>.mascot-card:nth-child(7){background:linear-gradient(170deg,#f5faff,#d6e6f4)!important}
+#intro #gallery>.mascot-card:nth-child(8){background:linear-gradient(170deg,#fdf6ff,#ecd5ef)!important}
+#intro #gallery img{display:block!important;width:100%!important;aspect-ratio:1/1!important;object-fit:contain!important;max-width:100%!important;border:0!important;box-shadow:none!important;background:transparent!important}
+#intro #gallery strong{font:800 clamp(11px,2.9vw,15px) 'Yu Mincho',serif!important;white-space:nowrap;color:#44332a!important}
+#intro #openProDemo{position:relative;margin:22px 0 15px!important;display:flex!important;justify-content:space-around!important;align-items:center!important;width:100%!important;min-height:66px!important;background:linear-gradient(165deg,#0e5b48,#04382e)!important;color:#ffe0a3!important;border:2px solid #d9b770!important;border-radius:17px!important;box-shadow:0 5px 0 #bca16f78!important;font:800 clamp(16px,5vw,24px) 'Yu Mincho',serif!important}
+.lower-cards{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:relative}
+.lower-card{display:block!important;min-width:0!important;padding:14px 9px!important;background:linear-gradient(150deg,#fffef5,#f8e8c8)!important;border:1.5px solid #caad75!important;border-radius:15px!important;text-decoration:none!important;color:#3a3028!important;box-shadow:0 5px 10px #744a2922!important}.lower-card__symbol{font-size:25px;color:#397d5a}.lower-card h3{font:800 clamp(13px,3.5vw,17px) 'Yu Mincho',serif!important;color:#4c3227!important;margin:6px 0!important}.lower-card p{font-size:11px!important;color:#6f5c49!important}.mini-icons{display:flex;flex-wrap:wrap;gap:3px}.mini-icons span{background:#fffbf0;border:1px solid #d4b879;border-radius:8px;padding:3px;font-size:9px}
+.luxury-disclaimer p{color:#776954!important;font-size:10px!important;line-height:1.6!important;margin:16px 0 0!important}
+.luxury-footer-art{height:90px!important;background:#0b4946!important;color:#e7c587!important;letter-spacing:30px!important;text-align:center;padding:25px!important}
+#quiz,#result,#proDemo{margin:20px 13px!important;border:1px solid #d2b77e!important;border-radius:16px!important;background:#fff9ec!important;box-shadow:0 8px 24px #0a332845!important}
+#intro button:focus-visible,#intro a:focus-visible{outline:3px solid #eb8e31;outline-offset:3px}
+@media(max-width:390px){.luxury-cover{min-height:360px!important;padding:17px 12px 100px!important}.luxury-cover h1{font-size:30px!important}.cover-top{font-size:16px!important}.luxury-paper{margin:-70px 8px 0!important;padding:17px 9px 22px!important}.chapter-header{gap:7px!important}.mode-buttons button strong{font-size:16px!important}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
