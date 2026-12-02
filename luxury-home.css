@@ -1,0 +1,62 @@
+/* 東洋ケアラボ 和風ラグジュアリー・ホーム Ver.3 — landing only.
+   Existing diagnosis IDs, scripts and results are unchanged. */
+:root{--g:#cda965;--deep:#082f32;--pine:#12443b;--paper:#fff9e9;--ink:#3f2b20}
+html{scroll-behavior:smooth}
+body{background:linear-gradient(180deg,#092f32 0,#1a5146 40%,#f8efdb 40%,#fbf5e8 100%)!important;color:#312a25}
+body>header{background:#0b3434!important;border-bottom:2px solid #c8a56d!important;padding:10px 14px!important;text-align:center}
+body>header .brand{color:#fce8b1!important;font-family:'Yu Mincho','Hiragino Mincho ProN',serif!important;font-size:17px!important;font-weight:800!important;letter-spacing:.03em}
+body>header .brand span{font-size:.82em}
+body>header small{color:#d7c9a6!important;font-size:10px!important;letter-spacing:.1em}
+main{max-width:770px!important;padding:0 0 35px!important;margin:auto!important}
+#intro.luxury-home{display:block!important;background:linear-gradient(155deg,#fffaf0,#f8efdc)!important;border:0!important;box-shadow:0 16px 46px #0b251c30!important;border-radius:0!important;padding:0!important;margin:0!important;overflow:hidden!important}
+.luxury-cover{position:relative;overflow:hidden;min-height:355px;padding:24px 18px 90px!important;background:linear-gradient(180deg,#062a3085,#0d393128 60%,#0b343a50),url('./luxury-scene.svg') center 47%/cover no-repeat!important;text-align:center;color:#fff4d8!important}
+.luxury-cover:before{position:absolute;content:"";inset:9px;pointer-events:none;border:1px solid #dbb779a3;border-radius:11px}
+.luxury-cover:after{position:absolute;content:"";left:27px;right:27px;bottom:48px;border-bottom:1px solid #ecc5838a}
+.cover-top{position:relative;z-index:1;display:flex;align-items:center;justify-content:center;gap:10px;margin:9px 0 16px;color:#ffe7ae;font-family:'Yu Mincho','Hiragino Mincho ProN',serif;font-weight:800;letter-spacing:.075em;text-shadow:0 2px 6px #102d2b}
+.cover-top small{font-size:.77em}
+.cover-leaf{color:#e5bc6c;font-size:14px}
+.cover-rule{position:relative;z-index:1;display:flex;align-items:center;gap:10px;justify-content:center;color:#efdfbb;font-size:11px;letter-spacing:.25em}
+.cover-rule i{height:1px;max-width:50px;flex:1;background:linear-gradient(90deg,transparent,#e5c687)}
+.cover-rule i:last-child{transform:scaleX(-1)}
+.cover-pretitle{position:relative;z-index:1;color:#f2e3ba!important;letter-spacing:.16em;font-size:12px!important;margin:35px 0 12px!important;text-shadow:0 2px 4px #062c29}
+.luxury-cover h1{position:relative;z-index:1;color:#fff2d2!important;font-family:'Yu Mincho','Hiragino Mincho ProN',serif!important;font-weight:800;font-size:clamp(30px,7.5vw,53px)!important;line-height:1.45!important;letter-spacing:.035em!important;text-shadow:0 3px 1px #432f1b,0 7px 20px #051c1c;margin:0!important}
+.luxury-cover h1 em{font-style:normal;color:#f8e0a5}
+.cover-divider{position:relative;z-index:1;margin-top:21px;color:#fce6af;font-size:15px;letter-spacing:.11em;text-shadow:0 2px 6px #071f20}
+.luxury-paper{position:relative;z-index:2;margin:-41px 12px 0;padding:15px 12px 20px;border:2px solid #d7b678;border-radius:24px 24px 12px 12px;background:linear-gradient(150deg,#fffdf5,#fff5df 65%,#f8ead2);box-shadow:0 6px 0 #ab7b4030,0 16px 30px #30251735}
+.luxury-paper:before{content:"";position:absolute;inset:7px;border:1px solid #e6c795;border-radius:17px;pointer-events:none}
+.mode-frame,.character-frame{position:relative;z-index:1}
+.chapter-header{display:flex;justify-content:center;align-items:center;gap:10px;color:#a67c3c;margin:5px 0 12px}
+.chapter-header>span{font-size:18px;color:#ba975d}
+.chapter-header h2{font-family:'Yu Mincho','Hiragino Mincho ProN',serif!important;font-weight:800!important;color:#42291c!important;font-size:clamp(19px,5.3vw,28px)!important;line-height:1.3;margin:0!important;border:0!important;padding:0!important;white-space:nowrap}
+#intro .mode-switch{background:transparent!important;border:0!important;padding:0!important;box-shadow:none!important;margin:0!important}
+#intro .mode-buttons{display:grid!important;grid-template-columns:1fr 1fr!important;gap:9px!important}
+#intro .mode-buttons button{display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;min-width:0!important;width:100%!important;min-height:94px!important;padding:11px 7px!important;border:2px solid #c6a267!important;border-radius:17px!important;background:linear-gradient(148deg,#fcf9ee,#f4e2bb)!important;box-shadow:inset 0 0 0 3px #fffcf3,0 5px 8px #8e713c29!important;color:#4b3423!important;font-size:17px!important;gap:3px!important}
+#intro .mode-buttons button.selected{background:linear-gradient(145deg,#174e42,#073832)!important;border-color:#d5b773!important;box-shadow:inset 0 0 0 2px #779773,0 5px 13px #123d2f4a!important;color:#fff3d1!important}
+.mode-symbol{font-size:23px}.mode-buttons button strong{font-family:'Yu Mincho',serif;font-size:18px}.mode-buttons button small{font-size:9px;white-space:normal;line-height:1.5;font-weight:500}
+#intro .mode-explain{color:#716452!important;font-size:11px!important;text-align:center!important;margin:10px 0!important}
+#intro #start.luxury-start{width:100%!important;min-height:53px!important;margin:8px 0 15px!important;padding:11px 8px!important;background:linear-gradient(135deg,#15483c,#06392f)!important;color:#ffe8b2!important;border:1px solid #c8a66d!important;border-radius:16px!important;font-size:16px!important;font-weight:800!important;box-shadow:inset 0 0 0 2px #ffffff17,0 6px 11px #16453735!important;display:flex;align-items:center;justify-content:space-around;gap:6px}
+.character-frame{padding-top:13px;border-top:1px solid #d5b683}
+.character-lead{text-align:center;font-size:11px!important;color:#7b6450!important;margin:-2px 0 14px!important}
+#intro .mascot-gallery{padding:0!important;margin:0!important;background:transparent!important;border:0!important;box-shadow:none!important}
+#intro #gallery{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:7px!important}
+#intro #gallery>.mascot-card{min-width:0!important;padding:3px 2px 7px!important;border:1px solid #d3b276!important;border-radius:13px!important;background:linear-gradient(160deg,#fff9ed,#f1dbb8)!important;box-shadow:0 3px 6px #876a3825!important;text-align:center;overflow:hidden!important}
+#intro #gallery>.mascot-card:nth-child(2),#intro #gallery>.mascot-card:nth-child(5){background:linear-gradient(160deg,#fbffed,#dfeec9)!important}
+#intro #gallery>.mascot-card:nth-child(3),#intro #gallery>.mascot-card:nth-child(4){background:linear-gradient(160deg,#fff4ea,#f6d7c8)!important}
+#intro #gallery>.mascot-card:nth-child(6),#intro #gallery>.mascot-card:nth-child(7){background:linear-gradient(160deg,#f6fbff,#d5e5ef)!important}
+#intro #gallery>.mascot-card:nth-child(8){background:linear-gradient(160deg,#fff3fb,#ecd9ec)!important}
+#intro #gallery img{width:100%!important;max-width:100%!important;aspect-ratio:1/1!important;object-fit:contain!important;display:block!important;border:0!important;box-shadow:none!important;background:transparent!important}
+#intro #gallery strong{display:block!important;font-family:'Yu Mincho',serif!important;font-size:clamp(11px,2.9vw,16px)!important;line-height:1.35!important;color:#402f21!important;margin-top:2px!important;white-space:nowrap}
+#intro #openProDemo.pro-entry{position:relative;z-index:1;width:100%!important;display:flex!important;align-items:center;justify-content:space-around!important;gap:8px;min-height:65px!important;margin:21px 0 15px!important;background:linear-gradient(115deg,#063e36,#0c594b)!important;color:#f9e7b4!important;border:2px solid #d2b174!important;border-radius:100px!important;font-family:'Yu Mincho','Hiragino Mincho ProN',serif!important;font-size:21px!important;box-shadow:inset 0 0 0 3px #f9ebbd30,0 7px 16px #113b2b49!important}
+.pro-entry span:first-child{font-size:27px;color:#f3d691}
+.lower-cards{position:relative;z-index:1;display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.lower-card{min-width:0;padding:13px 8px 10px!important;border:1.5px solid #caaa70!important;border-radius:16px!important;background:linear-gradient(150deg,#fffef6,#f7eacb)!important;color:#382f24!important;text-decoration:none!important;box-shadow:0 3px 8px #a58c5a28!important;display:block!important;text-align:center}
+.lower-card__symbol{color:#4d7752;font-size:24px;line-height:1.2}.lower-card h3{color:#483320!important;font-family:'Yu Mincho',serif!important;font-size:15px!important;line-height:1.4!important;margin:3px 0 4px!important}.lower-card p{color:#6d5b45!important;font-size:10px!important;line-height:1.5!important;margin:0 0 7px!important;min-height:30px}.mini-icons{display:grid;grid-template-columns:repeat(3,1fr);gap:3px}.mini-icons span{font-size:10px;color:#416246;background:#fffdf0;border:1px solid #ddc991;border-radius:8px;padding:6px 1px;white-space:nowrap}
+.luxury-disclaimer{position:relative;z-index:1;margin-top:15px}.luxury-disclaimer p{font-size:10px!important;line-height:1.65!important;color:#6f6558!important;margin:0!important}
+.luxury-footer-art{height:90px;background:linear-gradient(0deg,#083c3a,#1d6254);text-align:center;color:#efd3a0;letter-spacing:45px;font-size:30px;padding:23px 0 0;box-shadow:inset 0 12px 14px #082a333b}
+#quiz,#result,#proDemo{margin:18px 12px!important;background:#fffaf0!important;border:1px solid #d1b476!important;border-radius:18px!important;box-shadow:0 8px 25px #112d2526!important}
+#quiz h2,#result h2,#result h3{color:#24473d!important}
+#result .resultbox{border-radius:12px!important}
+#intro button:focus-visible,#intro a:focus-visible{outline:3px solid #f8a638;outline-offset:3px}
+@media(min-width:650px){.luxury-cover{min-height:450px;padding-top:34px!important}.luxury-paper{margin:-55px 35px 0;padding:24px 29px}.mode-buttons button{min-height:110px!important}}
+@media(max-width:355px){.cover-top{font-size:14px}.luxury-cover{min-height:320px;padding:20px 10px 70px!important}.luxury-cover h1{font-size:28px!important}.luxury-paper{margin:-38px 6px 0;padding:13px 7px}.chapter-header{gap:5px}.chapter-header h2{font-size:17px!important}.mini-icons span{font-size:9px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}

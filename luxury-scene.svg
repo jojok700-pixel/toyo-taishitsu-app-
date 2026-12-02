@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 730" preserveAspectRatio="xMidYMid slice">
+<defs>
+ <radialGradient id="sky" cx="70%" cy="25%" r="90%"><stop stop-color="#315a52"/><stop offset=".48" stop-color="#123e41"/><stop offset="1" stop-color="#06292e"/></radialGradient>
+ <radialGradient id="moon"><stop stop-color="#fff0bf"/><stop offset=".86" stop-color="#e5ce94"/><stop offset="1" stop-color="#d4ab62"/></radialGradient>
+ <linearGradient id="hill" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#2d6059"/><stop offset="1" stop-color="#092d32"/></linearGradient>
+ <linearGradient id="gold" x1="0" x2="1"><stop stop-color="#a87b3d"/><stop offset=".5" stop-color="#fff1bc"/><stop offset="1" stop-color="#bc995d"/></linearGradient>
+ <pattern id="speckles" width="83" height="81" patternUnits="userSpaceOnUse"><circle cx="14" cy="18" r="1.1" fill="#ffde9b" opacity=".6"/><circle cx="62" cy="50" r=".8" fill="#f6deae" opacity=".5"/></pattern>
+ <g id="flower"><path d="M0-10 C-7-19 -14-9 -6-2 C-19-8 -22 6 -8 6 C-14 18 0 21 4 9 C15 18 23 3 9-4 C17-17 1-20 0-10Z" fill="#f1d0c2" stroke="#f8e6d2" stroke-width="1.2"/><circle r="3.1" fill="#caa65f"/></g>
+</defs>
+<rect width="720" height="730" fill="url(#sky)"/><rect width="720" height="730" fill="url(#speckles)"/>
+<circle cx="578" cy="180" r="89" fill="#fbda93" opacity=".06"/><circle cx="578" cy="180" r="68" fill="url(#moon)"/><circle cx="552" cy="161" r="13" fill="#c4ad7d" opacity=".23"/><circle cx="597" cy="193" r="20" fill="#c4ad7d" opacity=".23"/>
+<path d="M0 392L81 291L154 370L266 246L372 365L471 268L548 347L653 264L720 338V730H0Z" fill="#2c5854" opacity=".75"/>
+<path d="M0 454L115 329L208 403L314 296L405 411L525 325L634 413L720 330V730H0Z" fill="#17464a" opacity=".82"/>
+<path d="M0 494L114 422L233 463L331 396L456 472L575 413L720 479V730H0Z" fill="url(#hill)"/>
+<path d="M0 522 Q170 476 352 511T720 513V730H0Z" fill="#092e36"/>
+<!-- ink clouds -->
+<g stroke="#d0a76d" stroke-width="1.7" fill="none" opacity=".45"><path d="M37 191q34-23 65 0t72-1m-117 17q44-13 68 0t58-1"/><path d="M482 329q38-20 67 0t93-5m-123 19q30-12 59 0"/></g>
+<!-- pagoda -->
+<g transform="translate(585 338)" fill="#061e27" stroke="#d3a764" stroke-width="2.1" stroke-linejoin="round"><path d="M-65 115h133v12H-65z"/><path d="M-44 52h89v63h-89z"/><path d="M-68 51q70-35 135 0l-23 7H-42z"/><path d="M-28 9h57v41h-57z"/><path d="M-49 9q49-30 99 0l-19 7H-30z"/><path d="M-7-23h13V6H-7z"/><path d="M-27-19q25-23 52 0l-15 6h-22z"/><path d="M-26 59h21v55h-21zm31 0h21v55H5z" fill="#eac37c" opacity=".45"/><path d="M-18 19h37v25h-37z" fill="#d7b46c" opacity=".5"/></g>
+<!-- sakura branches -->
+<g fill="none" stroke="#695443" stroke-width="8" stroke-linecap="round"><path d="M-15 85Q85 92 205 190M5 130q112-61 182-37M92 143q-18 64 4 101M158 171q72-1 111 53"/></g>
+<g fill="none" stroke="#8a694c" stroke-width="3" stroke-linecap="round"><path d="M52 106l-11-36m89 32l12-38m37 121l30-11m-131-29l-32 26m99-35l-12-30"/></g>
+<g opacity=".95"><use href="#flower" transform="translate(42 73) scale(1.55)"/><use href="#flower" transform="translate(122 104) scale(1.18)"/><use href="#flower" transform="translate(190 94) scale(1.35)"/><use href="#flower" transform="translate(72 156) scale(1.65)"/><use href="#flower" transform="translate(97 239) scale(.95)"/><use href="#flower" transform="translate(160 180) scale(1.4)"/><use href="#flower" transform="translate(223 196) scale(1.07)"/><use href="#flower" transform="translate(41 193) scale(.8)"/><use href="#flower" transform="translate(261 228) scale(.85)"/></g>
+<!-- lower waves -->
+<g fill="none" stroke="url(#gold)" stroke-width="2" opacity=".7"><path d="M-30 597q73-42 146 0t146 0t146 0t146 0t146 0"/><path d="M-30 620q73-42 146 0t146 0t146 0t146 0t146 0"/><path d="M-30 644q73-42 146 0t146 0t146 0t146 0t146 0"/><path d="M-30 670q73-42 146 0t146 0t146 0t146 0t146 0"/></g>
+</svg>
